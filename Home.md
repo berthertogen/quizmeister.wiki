@@ -1,8 +1,8 @@
-### [Client](/Quizmeister/Client)
+### Client
 - https://quizmeister.hertogen.net/
 
-### [Administration](/Quizmeister/Beheer/Dashboard)
+### Administration
 - https://quizmeister-administration.hertogen.net/
 
-### [Presentation](/Quizmeister/Beheer/Dashboard)
+### Presentation
 - https://quizmeister-presentation.hertogen.net/
